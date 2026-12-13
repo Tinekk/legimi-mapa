@@ -2,7 +2,9 @@ name: Aktualizacja danych i deploy
 
 on:
   schedule:
-    - cron: "*/10 * * * *"
+    # co godzinę 6:00–17:00 UTC; job "gate" zostawia tylko 8:00–18:00 czasu polskiego
+    # (zimą UTC+1, latem UTC+2 – dlatego zakres UTC jest szerszy)
+    - cron: "0 6-17 * * *"
   workflow_dispatch:
   push:
     branches: [main]
@@ -18,7 +20,25 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - id: check
+        run: |
+          hour=$(TZ=Europe/Warsaw date +%-H)
+          echo "Godzina w Warszawie: $hour"
+          # ręczne uruchomienie i push zawsze przechodzą; cron tylko 8–18
+          if [ "${{ github.event_name }}" != "schedule" ] || { [ "$hour" -ge 8 ] && [ "$hour" -le 18 ]; }; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          fi
+
   update:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     environment:

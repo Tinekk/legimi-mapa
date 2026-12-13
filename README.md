@@ -10,7 +10,7 @@ Mapa pokazuje, ile kodów Legimi zostało w każdej filii Biblioteki Kraków
 
 ## Jak to działa
 Biblioteka nie udostępnia API, więc GitHub Action (`.github/workflows/update.yml`)
-co ~10 minut pobiera tabelę HTML (`scripts/scrape.mjs`), zapisuje `site/data.json`
+co godzinę w godzinach 8–18 (czasu polskiego) pobiera tabelę HTML (`scripts/scrape.mjs`), zapisuje `site/data.json`
 i publikuje katalog `site/` na GitHub Pages. Mapa: Leaflet + OpenStreetMap.
 Wszystko jest darmowe, bez kluczy API.
 

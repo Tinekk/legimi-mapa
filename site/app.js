@@ -1,7 +1,8 @@
 "use strict";
 
-const REFRESH_MS = 2 * 60 * 1000; // dane na serwerze odświeża GitHub Action (co ~10 min)
-const STALE_MS = 90 * 60 * 1000; // ostrzeżenie, gdy dane są starsze niż 1,5 h
+const REFRESH_MS = 10 * 60 * 1000; // dane odświeża GitHub Action (co godzinę, 8–18)
+const STALE_MS = 3 * 60 * 60 * 1000; // ostrzeżenie, gdy dane są starsze niż 3 h…
+const ACTIVE_HOURS = [9, 19]; // …ale tylko w godzinach, w których dane powinny się aktualizować
 const STORAGE_KEY = "legimi-only-available";
 
 const map = L.map("map", { zoomControl: true }).setView([50.0614, 19.9366], 12);
@@ -144,9 +145,11 @@ if (window.matchMedia("(max-width: 640px)").matches) setCollapsed(true);
 function renderMeta() {
   // "2026-12-13 15:57:05" to czas lokalny (Polska)
   const updated = data.updatedAt ? new Date(data.updatedAt.replace(" ", "T")) : null;
-  const stale = updated && Date.now() - updated.getTime() > STALE_MS;
+  const hourPL = Number(new Intl.DateTimeFormat("pl-PL", { hour: "numeric", hourCycle: "h23", timeZone: "Europe/Warsaw" }).format(new Date()));
+  const activeNow = hourPL >= ACTIVE_HOURS[0] && hourPL <= ACTIVE_HOURS[1];
+  const stale = updated && activeNow && Date.now() - updated.getTime() > STALE_MS;
   meta.textContent = updated
-    ? `Ostatnia aktualizacja biblioteki: ${updated.toLocaleString("pl-PL", { dateStyle: "short", timeStyle: "short" })}${stale ? " – dane mogą być nieaktualne" : ""}`
+    ? `Ostatnia aktualizacja: ${updated.toLocaleString("pl-PL", { dateStyle: "short", timeStyle: "short" })}${stale ? " – dane mogą być nieaktualne" : ""} · odświeżane co godzinę, 8–18`
     : "Brak informacji o aktualizacji";
   meta.classList.toggle("is-stale", Boolean(stale));
 }
