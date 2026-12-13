@@ -1,0 +1,626 @@
+{
+ "source": "https://biblioteka.krakow.pl/legimi_stat/index.html",
+ "updatedAt": "2026-12-13 15:57:05",
+ "branches": [
+  {
+   "id": "Biblioteka Główna",
+   "name": "Biblioteka Główna",
+   "url": "https://biblioteka.krakow.pl/biblioteka-glowna",
+   "codes": 0,
+   "address": "ul. Powroźnicza 2",
+   "note": null,
+   "lat": 50.0519954,
+   "lng": 19.9295995
+  },
+  {
+   "id": "Filia 1",
+   "name": "Filia 1",
+   "url": "https://biblioteka.krakow.pl/filia-1",
+   "codes": 0,
+   "address": "ul. J. Dietla 80/82",
+   "note": null,
+   "lat": 50.0574227,
+   "lng": 19.9451468
+  },
+  {
+   "id": "Filia 2",
+   "name": "Filia 2",
+   "url": "https://biblioteka.krakow.pl/filia-2",
+   "codes": 0,
+   "address": "ul. Krakowska 29",
+   "note": null,
+   "lat": 50.0492788,
+   "lng": 19.9429023
+  },
+  {
+   "id": "Filia 3",
+   "name": "Filia 3",
+   "url": "https://biblioteka.krakow.pl/filia-3",
+   "codes": 0,
+   "address": "Pl. J. Nowaka-Jeziorańskiego 3",
+   "note": null,
+   "lat": 50.0654165,
+   "lng": 19.9471482
+  },
+  {
+   "id": "Filia 4",
+   "name": "Filia 4",
+   "url": "https://biblioteka.krakow.pl/filia-4",
+   "codes": 0,
+   "address": "ul. S. Bobrowskiego 11",
+   "note": null,
+   "lat": 50.059011,
+   "lng": 19.9672368
+  },
+  {
+   "id": "Filia 5",
+   "name": "Filia 5",
+   "url": "https://biblioteka.krakow.pl/filia-5",
+   "codes": 0,
+   "address": "ul. A. Lubomirskiego 7a",
+   "note": null,
+   "lat": 50.067896,
+   "lng": 19.951148
+  },
+  {
+   "id": "Filia 6",
+   "name": "Filia 6",
+   "url": "https://biblioteka.krakow.pl/filia-6",
+   "codes": 0,
+   "address": "Al. I. Daszyńskiego 22",
+   "note": null,
+   "lat": 50.05661,
+   "lng": 19.9533424
+  },
+  {
+   "id": "Filia 7",
+   "name": "Filia 7",
+   "url": "https://biblioteka.krakow.pl/filia-7",
+   "codes": 0,
+   "address": "Al. Pokoju 33",
+   "note": null,
+   "lat": 50.0588267,
+   "lng": 19.9758762
+  },
+  {
+   "id": "Filia 8",
+   "name": "Filia 8",
+   "url": "https://biblioteka.krakow.pl/filia-8",
+   "codes": 0,
+   "address": "ul. J. Brodowicza 1",
+   "note": null,
+   "lat": 50.0693346,
+   "lng": 19.9611406
+  },
+  {
+   "id": "Filia 10",
+   "name": "Filia 10",
+   "url": "https://biblioteka.krakow.pl/filia-10",
+   "codes": 0,
+   "address": "Al. 29 Listopada 59",
+   "note": null,
+   "lat": 50.082513,
+   "lng": 19.9524503
+  },
+  {
+   "id": "Filia 11",
+   "name": "Filia 11",
+   "url": "https://biblioteka.krakow.pl/filia-11",
+   "codes": 0,
+   "address": "ul. Bosaków 11",
+   "note": null,
+   "lat": 50.0841821,
+   "lng": 19.9632168
+  },
+  {
+   "id": "Filia 12",
+   "name": "Filia 12",
+   "url": "https://biblioteka.krakow.pl/filia-12",
+   "codes": 0,
+   "address": "ul. Łąkowa 27",
+   "note": null,
+   "lat": 50.0734051,
+   "lng": 19.9839275
+  },
+  {
+   "id": "Filia 13",
+   "name": "Filia 13",
+   "url": "https://biblioteka.krakow.pl/filia-13",
+   "codes": 0,
+   "address": "ul. M. Dzielskiego 2",
+   "note": null,
+   "lat": 50.0830018,
+   "lng": 19.9757674
+  },
+  {
+   "id": "Filia 14",
+   "name": "Filia 14",
+   "url": "https://biblioteka.krakow.pl/filia-14",
+   "codes": 0,
+   "address": "ul. Ugorek 14",
+   "note": null,
+   "lat": 50.0769455,
+   "lng": 19.9808031
+  },
+  {
+   "id": "Filia 15",
+   "name": "Filia 15",
+   "url": "https://biblioteka.krakow.pl/filia-15",
+   "codes": 0,
+   "address": "ul. Dobrego Pasterza 100",
+   "note": null,
+   "lat": 50.0880343,
+   "lng": 19.968377
+  },
+  {
+   "id": "Filia 16",
+   "name": "Filia 16",
+   "url": "https://biblioteka.krakow.pl/filia-16",
+   "codes": 0,
+   "address": "ul. W. Eljasza-Radzikowskiego 29",
+   "note": null,
+   "lat": 50.0835446,
+   "lng": 19.9040225
+  },
+  {
+   "id": "Filia „Chochoł” (nr 17)",
+   "name": "Filia „Chochoł” (nr 17)",
+   "url": "https://biblioteka.krakow.pl/filia-17",
+   "codes": 0,
+   "address": "ul. Ojcowska 116",
+   "note": null,
+   "lat": 50.0999887,
+   "lng": 19.884163
+  },
+  {
+   "id": "Filia 18",
+   "name": "Filia 18",
+   "url": "https://biblioteka.krakow.pl/filia-18",
+   "codes": 0,
+   "address": "ul. ks. K. Siemaszki 31",
+   "note": null,
+   "lat": 50.0866681,
+   "lng": 19.9405129
+  },
+  {
+   "id": "Filia 19",
+   "name": "Filia 19",
+   "url": "https://biblioteka.krakow.pl/filia-19",
+   "codes": 0,
+   "address": "ul. Władysława Łokietka 267",
+   "note": null,
+   "lat": 50.1121634,
+   "lng": 19.8993922
+  },
+  {
+   "id": "Filia 20",
+   "name": "Filia 20",
+   "url": "https://biblioteka.krakow.pl/filia-20",
+   "codes": 0,
+   "address": "ul. Opolska 37",
+   "note": null,
+   "lat": 50.0908294,
+   "lng": 19.9266437
+  },
+  {
+   "id": "Filia 21",
+   "name": "Filia 21",
+   "url": "https://biblioteka.krakow.pl/filia-21",
+   "codes": 0,
+   "address": "ul. Królewska 59",
+   "note": null,
+   "lat": 50.0734628,
+   "lng": 19.9149954
+  },
+  {
+   "id": "Filia 22",
+   "name": "Filia 22",
+   "url": "https://biblioteka.krakow.pl/filia-22",
+   "codes": 0,
+   "address": "ul. H. Sienkiewicza 2",
+   "note": null,
+   "lat": 50.0700902,
+   "lng": 19.9256031
+  },
+  {
+   "id": "Filia 23",
+   "name": "Filia 23",
+   "url": "https://biblioteka.krakow.pl/filia-23",
+   "codes": 0,
+   "address": "ul. Balicka 297",
+   "note": null,
+   "lat": 50.0844247,
+   "lng": 19.8454586
+  },
+  {
+   "id": "Filia 24",
+   "name": "Filia 24",
+   "url": "https://biblioteka.krakow.pl/filia-24",
+   "codes": 0,
+   "address": "ul. Na Błonie 13d",
+   "note": null,
+   "lat": 50.0781257,
+   "lng": 19.8852376
+  },
+  {
+   "id": "Filia 25",
+   "name": "Filia 25",
+   "url": "https://biblioteka.krakow.pl/filia-25",
+   "codes": 0,
+   "address": "ul. J. Fałata 2",
+   "note": null,
+   "lat": 50.057099,
+   "lng": 19.9188176
+  },
+  {
+   "id": "Filia 26",
+   "name": "Filia 26",
+   "url": "https://biblioteka.krakow.pl/filia-26",
+   "codes": 0,
+   "address": "ul. B. Komorowskiego 11",
+   "note": null,
+   "lat": 50.0857898,
+   "lng": 19.9734494
+  },
+  {
+   "id": "Filia 27",
+   "name": "Filia 27",
+   "url": "https://biblioteka.krakow.pl/filia-27",
+   "codes": 0,
+   "address": "ul. Królowej Jadwigi 37b",
+   "note": null,
+   "lat": 50.0549451,
+   "lng": 19.9095031
+  },
+  {
+   "id": "Filia 28",
+   "name": "Filia 28",
+   "url": "https://biblioteka.krakow.pl/filia-28",
+   "codes": 0,
+   "address": "ul. Komandosów 1",
+   "note": null,
+   "lat": 50.0456259,
+   "lng": 19.9306909
+  },
+  {
+   "id": "Filia 29",
+   "name": "Filia 29",
+   "url": "https://biblioteka.krakow.pl/filia-29",
+   "codes": 0,
+   "address": "ul. Praska 52",
+   "note": null,
+   "lat": 50.0461604,
+   "lng": 19.9107396
+  },
+  {
+   "id": "Filia 30",
+   "name": "Filia 30",
+   "url": "https://biblioteka.krakow.pl/filia-30",
+   "codes": 10,
+   "address": "ul. Dziewiarzy 7",
+   "note": "7-10 grudnia nieczynne",
+   "lat": 50.0180825,
+   "lng": 19.8069295
+  },
+  {
+   "id": "Filia 31",
+   "name": "Filia 31",
+   "url": "https://biblioteka.krakow.pl/filia-31",
+   "codes": 0,
+   "address": "ul. J. Kantego Przyzby 10",
+   "note": null,
+   "lat": 50.0215452,
+   "lng": 19.9108267
+  },
+  {
+   "id": "Filia 31 Punkt",
+   "name": "Filia 31 Punkt",
+   "url": "https://biblioteka.krakow.pl/punkt-biblioteczny-dla-mlodziezy-filii-nr-31",
+   "codes": 0,
+   "address": "ul. Zachodnia 7/3a",
+   "note": null,
+   "lat": 50.0229976,
+   "lng": 19.908306
+  },
+  {
+   "id": "Filia 32",
+   "name": "Filia 32",
+   "url": "https://biblioteka.krakow.pl/filia-32",
+   "codes": 0,
+   "address": "ul. Żywiecka 32",
+   "note": null,
+   "lat": 50.0141253,
+   "lng": 19.9177633
+  },
+  {
+   "id": "Filia 33",
+   "name": "Filia 33",
+   "url": "https://biblioteka.krakow.pl/filia-33",
+   "codes": 0,
+   "address": "ul. Zakopiańska 103",
+   "note": null,
+   "lat": 50.014925,
+   "lng": 19.9286709
+  },
+  {
+   "id": "Filia 34",
+   "name": "Filia 34",
+   "url": "https://biblioteka.krakow.pl/filia-34",
+   "codes": 0,
+   "address": "ul. Borsucza 12",
+   "note": null,
+   "lat": 50.027647,
+   "lng": 19.9297157
+  },
+  {
+   "id": "Filia 35",
+   "name": "Filia 35",
+   "url": "https://biblioteka.krakow.pl/filia-35",
+   "codes": 0,
+   "address": "ul. T. Chałubińskiego 47",
+   "note": null,
+   "lat": 49.9895599,
+   "lng": 19.9418235
+  },
+  {
+   "id": "Filia 36",
+   "name": "Filia 36",
+   "url": "https://biblioteka.krakow.pl/filia-36",
+   "codes": 0,
+   "address": "ul. H. Niewodniczańskiego 123",
+   "note": null,
+   "lat": 49.9800687,
+   "lng": 19.955183
+  },
+  {
+   "id": "Filia 37",
+   "name": "Filia 37",
+   "url": "https://biblioteka.krakow.pl/filia-37",
+   "codes": 0,
+   "address": "ul. J.I. Sztaudyngera 5",
+   "note": null,
+   "lat": 49.9947053,
+   "lng": 19.9880832
+  },
+  {
+   "id": "Filia „Sportowa” (nr 38)",
+   "name": "Filia „Sportowa” (nr 38)",
+   "url": "https://biblioteka.krakow.pl/filia-38",
+   "codes": 0,
+   "address": "ul. W. Sławka 10",
+   "note": null,
+   "lat": 50.0259461,
+   "lng": 19.9582554
+  },
+  {
+   "id": "Filia 39",
+   "name": "Filia 39",
+   "url": "https://biblioteka.krakow.pl/filia-39",
+   "codes": 0,
+   "address": "ul. por. Halszki 1",
+   "note": null,
+   "lat": 50.0132919,
+   "lng": 19.9501412
+  },
+  {
+   "id": "Filia 40",
+   "name": "Filia 40",
+   "url": "https://biblioteka.krakow.pl/filia-40",
+   "codes": 0,
+   "address": "ul. Łużycka 55",
+   "note": null,
+   "lat": 50.0128487,
+   "lng": 19.972315
+  },
+  {
+   "id": "Filia 41",
+   "name": "Filia 41",
+   "url": "https://biblioteka.krakow.pl/filia-41",
+   "codes": 0,
+   "address": "ul. Gołaśka 13/1",
+   "note": null,
+   "lat": 50.0146222,
+   "lng": 19.953758
+  },
+  {
+   "id": "Filia 42",
+   "name": "Filia 42",
+   "url": "https://biblioteka.krakow.pl/filia-42",
+   "codes": 0,
+   "address": "ul. Agatowa 33",
+   "note": null,
+   "lat": 50.0226659,
+   "lng": 20.0484639
+  },
+  {
+   "id": "Filia 42 Punkt",
+   "name": "Filia 42 Punkt",
+   "url": "https://biblioteka.krakow.pl/punkt-biblioteczny-filii-nr-42",
+   "codes": 0,
+   "address": "ul. Telimeny 9",
+   "note": "Nieczynne do odwołania. Kody do odbioru w F42 [ul. Agatowa 33]",
+   "lat": 50.0197437,
+   "lng": 20.0161369
+  },
+  {
+   "id": "Filia 43",
+   "name": "Filia 43",
+   "url": "https://biblioteka.krakow.pl/filia-43",
+   "codes": 0,
+   "address": "ul. gen. J. Jasińskiego 32",
+   "note": null,
+   "lat": 50.0237807,
+   "lng": 19.9917139
+  },
+  {
+   "id": "Filia „Pod Kawką” (nr 44)",
+   "name": "Filia „Pod Kawką” (nr 44)",
+   "url": "https://biblioteka.krakow.pl/filia-44",
+   "codes": 0,
+   "address": "ul. Spółdzielców 3",
+   "note": null,
+   "lat": 50.0186706,
+   "lng": 19.9818402
+  },
+  {
+   "id": "Filia 45",
+   "name": "Filia 45",
+   "url": "https://biblioteka.krakow.pl/filia-45",
+   "codes": 0,
+   "address": "ul. L. Teligi 24",
+   "note": null,
+   "lat": 50.0160142,
+   "lng": 20.0085234
+  },
+  {
+   "id": "Filia 45 Popularnonaukowa",
+   "name": "Filia 45 Popularnonaukowa",
+   "url": "https://biblioteka.krakow.pl/filia-45",
+   "codes": 0,
+   "address": "ul. L. Teligi 24",
+   "note": null,
+   "lat": 50.0160142,
+   "lng": 20.0085234
+  },
+  {
+   "id": "Filia 46",
+   "name": "Filia 46",
+   "url": "https://biblioteka.krakow.pl/filia-46",
+   "codes": 0,
+   "address": "ul. B. Limanowskiego 4",
+   "note": null,
+   "lat": 50.0446178,
+   "lng": 19.950831
+  },
+  {
+   "id": "Filia 47",
+   "name": "Filia 47",
+   "url": "https://biblioteka.krakow.pl/filia-47",
+   "codes": 0,
+   "address": "Os. Dywizjonu 303 1",
+   "note": null,
+   "lat": 50.0820595,
+   "lng": 20.0045618
+  },
+  {
+   "id": "Filia 48",
+   "name": "Filia 48",
+   "url": "https://biblioteka.krakow.pl/filia-48",
+   "codes": 0,
+   "address": "Os. Bohaterów Września 26",
+   "note": null,
+   "lat": 50.0984773,
+   "lng": 20.0122588
+  },
+  {
+   "id": "Filia 49",
+   "name": "Filia 49",
+   "url": "https://biblioteka.krakow.pl/filia-49",
+   "codes": 0,
+   "address": "Os. Tysiąclecia 42",
+   "note": null,
+   "lat": 50.0937177,
+   "lng": 20.0027113
+  },
+  {
+   "id": "Filia 50",
+   "name": "Filia 50",
+   "url": "https://biblioteka.krakow.pl/filia-50",
+   "codes": 0,
+   "address": "Os. Kościuszkowskie 5",
+   "note": null,
+   "lat": 50.0846486,
+   "lng": 20.0137919
+  },
+  {
+   "id": "Filia 51",
+   "name": "Filia 51",
+   "url": "https://biblioteka.krakow.pl/filia-51",
+   "codes": 0,
+   "address": "Os. Kalinowe 4",
+   "note": null,
+   "lat": 50.0891906,
+   "lng": 20.0148022
+  },
+  {
+   "id": "Filia 52",
+   "name": "Filia 52",
+   "url": "https://biblioteka.krakow.pl/filia-52",
+   "codes": 0,
+   "address": "Os. Na Stoku 1",
+   "note": null,
+   "lat": 50.0942525,
+   "lng": 20.0575363
+  },
+  {
+   "id": "Filia 53",
+   "name": "Filia 53",
+   "url": "https://biblioteka.krakow.pl/filia-53",
+   "codes": 0,
+   "address": "Os. Stalowe 12",
+   "note": "REMONT - kody w F56 Dorośli [Os. Zgody 7]",
+   "lat": 50.0737411,
+   "lng": 20.0492494
+  },
+  {
+   "id": "Filia 54",
+   "name": "Filia 54",
+   "url": "https://biblioteka.krakow.pl/filia-54",
+   "codes": 0,
+   "address": "Os. Młodości 8",
+   "note": null,
+   "lat": 50.0673409,
+   "lng": 20.0501099
+  },
+  {
+   "id": "Filia „Teatralna” (nr 55)",
+   "name": "Filia „Teatralna” (nr 55)",
+   "url": "https://biblioteka.krakow.pl/filia-55",
+   "codes": 0,
+   "address": "Os. Teatralne 25",
+   "note": null,
+   "lat": 50.0795183,
+   "lng": 20.0309951
+  },
+  {
+   "id": "Filia 56 Oddział dla dorosłych",
+   "name": "Filia 56 Oddział dla dorosłych",
+   "url": "https://biblioteka.krakow.pl/filia-56",
+   "codes": 0,
+   "address": "Os. Zgody 7",
+   "note": null,
+   "lat": 50.0759262,
+   "lng": 20.0379002
+  },
+  {
+   "id": "Filia 56 Oddział dla dzieci",
+   "name": "Filia 56 Oddział dla dzieci",
+   "url": "https://biblioteka.krakow.pl/filia-56",
+   "codes": 0,
+   "address": "Os. Zgody 7",
+   "note": null,
+   "lat": 50.0759262,
+   "lng": 20.0379002
+  },
+  {
+   "id": "Filia „Gotyk” (nr 57)",
+   "name": "Filia „Gotyk” (nr 57)",
+   "url": "https://biblioteka.krakow.pl/filia-57",
+   "codes": 0,
+   "address": "ul. ks. J. Meiera 16c",
+   "note": null,
+   "lat": 50.0983811,
+   "lng": 19.9639488
+  },
+  {
+   "id": "Filia „Kosmos” (nr 58)",
+   "name": "Filia „Kosmos” (nr 58)",
+   "url": "https://biblioteka.krakow.pl/filia-58",
+   "codes": 0,
+   "address": "ul. Borkowska 25",
+   "note": null,
+   "lat": 50.0037187,
+   "lng": 19.9050731
+  }
+ ]
+}

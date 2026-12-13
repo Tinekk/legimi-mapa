@@ -1,0 +1,374 @@
+{
+ "Biblioteka Główna": {
+  "lat": 50.0519954,
+  "lng": 19.9295995,
+  "address": "ul. Powroźnicza 2",
+  "query": "Powroźnicza 2"
+ },
+ "Filia „Chochoł” (nr 17)": {
+  "lat": 50.0999887,
+  "lng": 19.884163,
+  "address": "ul. Ojcowska 116",
+  "query": "Ojcowska 116"
+ },
+ "Filia „Gotyk” (nr 57)": {
+  "lat": 50.0983811,
+  "lng": 19.9639488,
+  "address": "ul. ks. J. Meiera 16c",
+  "query": "Meiera 16c"
+ },
+ "Filia „Kosmos” (nr 58)": {
+  "lat": 50.0037187,
+  "lng": 19.9050731,
+  "address": "ul. Borkowska 25",
+  "query": "Borkowska 25"
+ },
+ "Filia „Pod Kawką” (nr 44)": {
+  "lat": 50.0186706,
+  "lng": 19.9818402,
+  "address": "ul. Spółdzielców 3",
+  "query": "Spółdzielców 3"
+ },
+ "Filia „Sportowa” (nr 38)": {
+  "lat": 50.0259461,
+  "lng": 19.9582554,
+  "address": "ul. W. Sławka 10",
+  "query": "Sławka 10"
+ },
+ "Filia „Teatralna” (nr 55)": {
+  "lat": 50.0795183,
+  "lng": 20.0309951,
+  "address": "Os. Teatralne 25",
+  "query": "osiedle Teatralne 25"
+ },
+ "Filia 1": {
+  "lat": 50.0574227,
+  "lng": 19.9451468,
+  "address": "ul. J. Dietla 80/82",
+  "query": "Dietla 80/82"
+ },
+ "Filia 2": {
+  "lat": 50.0492788,
+  "lng": 19.9429023,
+  "address": "ul. Krakowska 29",
+  "query": "Krakowska 29"
+ },
+ "Filia 3": {
+  "lat": 50.0654165,
+  "lng": 19.9471482,
+  "address": "Pl. J. Nowaka-Jeziorańskiego 3",
+  "query": "plac Nowaka-Jeziorańskiego 3"
+ },
+ "Filia 4": {
+  "lat": 50.059011,
+  "lng": 19.9672368,
+  "address": "ul. S. Bobrowskiego 11",
+  "query": "Bobrowskiego 11"
+ },
+ "Filia 5": {
+  "lat": 50.067896,
+  "lng": 19.951148,
+  "address": "ul. A. Lubomirskiego 7a",
+  "query": "Lubomirskiego 7a"
+ },
+ "Filia 6": {
+  "lat": 50.05661,
+  "lng": 19.9533424,
+  "address": "Al. I. Daszyńskiego 22",
+  "query": "aleja Daszyńskiego 22"
+ },
+ "Filia 7": {
+  "lat": 50.0588267,
+  "lng": 19.9758762,
+  "address": "Al. Pokoju 33",
+  "query": "aleja Pokoju 33"
+ },
+ "Filia 8": {
+  "lat": 50.0693346,
+  "lng": 19.9611406,
+  "address": "ul. J. Brodowicza 1",
+  "query": "Brodowicza 1"
+ },
+ "Filia 10": {
+  "lat": 50.082513,
+  "lng": 19.9524503,
+  "address": "Al. 29 Listopada 59",
+  "query": "aleja 29 Listopada 59"
+ },
+ "Filia 11": {
+  "lat": 50.0841821,
+  "lng": 19.9632168,
+  "address": "ul. Bosaków 11",
+  "query": "Bosaków 11"
+ },
+ "Filia 12": {
+  "lat": 50.0734051,
+  "lng": 19.9839275,
+  "address": "ul. Łąkowa 27",
+  "query": "Łąkowa 27"
+ },
+ "Filia 13": {
+  "lat": 50.0830018,
+  "lng": 19.9757674,
+  "address": "ul. M. Dzielskiego 2",
+  "query": "Dzielskiego 2"
+ },
+ "Filia 14": {
+  "lat": 50.0769455,
+  "lng": 19.9808031,
+  "address": "ul. Ugorek 14",
+  "query": "Ugorek 14"
+ },
+ "Filia 15": {
+  "lat": 50.0880343,
+  "lng": 19.968377,
+  "address": "ul. Dobrego Pasterza 100",
+  "query": "Dobrego Pasterza 100"
+ },
+ "Filia 16": {
+  "lat": 50.0835446,
+  "lng": 19.9040225,
+  "address": "ul. W. Eljasza-Radzikowskiego 29",
+  "query": "Radzikowskiego 29 (ręcznie: w OSM \"Eliasza\")"
+ },
+ "Filia 18": {
+  "lat": 50.0866681,
+  "lng": 19.9405129,
+  "address": "ul. ks. K. Siemaszki 31",
+  "query": "Siemaszki 31"
+ },
+ "Filia 19": {
+  "lat": 50.1121634,
+  "lng": 19.8993922,
+  "address": "ul. Władysława Łokietka 267",
+  "query": "Władysława Łokietka 267"
+ },
+ "Filia 20": {
+  "lat": 50.0908294,
+  "lng": 19.9266437,
+  "address": "ul. Opolska 37",
+  "query": "Opolska 37"
+ },
+ "Filia 21": {
+  "lat": 50.0734628,
+  "lng": 19.9149954,
+  "address": "ul. Królewska 59",
+  "query": "Królewska 59"
+ },
+ "Filia 22": {
+  "lat": 50.0700902,
+  "lng": 19.9256031,
+  "address": "ul. H. Sienkiewicza 2",
+  "query": "Sienkiewicza 2"
+ },
+ "Filia 23": {
+  "lat": 50.0844247,
+  "lng": 19.8454586,
+  "address": "ul. Balicka 297",
+  "query": "Balicka 297"
+ },
+ "Filia 24": {
+  "lat": 50.0781257,
+  "lng": 19.8852376,
+  "address": "ul. Na Błonie 13d",
+  "query": "Na Błonie 13d"
+ },
+ "Filia 25": {
+  "lat": 50.057099,
+  "lng": 19.9188176,
+  "address": "ul. J. Fałata 2",
+  "query": "Fałata 2"
+ },
+ "Filia 26": {
+  "lat": 50.0857898,
+  "lng": 19.9734494,
+  "address": "ul. B. Komorowskiego 11",
+  "query": "Komorowskiego 11"
+ },
+ "Filia 27": {
+  "lat": 50.0549451,
+  "lng": 19.9095031,
+  "address": "ul. Królowej Jadwigi 37b",
+  "query": "Królowej Jadwigi 37b"
+ },
+ "Filia 28": {
+  "lat": 50.0456259,
+  "lng": 19.9306909,
+  "address": "ul. Komandosów 1",
+  "query": "Komandosów 1"
+ },
+ "Filia 29": {
+  "lat": 50.0461604,
+  "lng": 19.9107396,
+  "address": "ul. Praska 52",
+  "query": "Praska 52"
+ },
+ "Filia 30": {
+  "lat": 50.0180825,
+  "lng": 19.8069295,
+  "address": "ul. Dziewiarzy 7",
+  "query": "Dziewiarzy 7"
+ },
+ "Filia 31": {
+  "lat": 50.0215452,
+  "lng": 19.9108267,
+  "address": "ul. J. Kantego Przyzby 10",
+  "query": "Kantego Przyzby 10"
+ },
+ "Filia 31 Punkt": {
+  "lat": 50.0229976,
+  "lng": 19.908306,
+  "address": "ul. Zachodnia 7/3a",
+  "query": "Zachodnia 7/3a"
+ },
+ "Filia 32": {
+  "lat": 50.0141253,
+  "lng": 19.9177633,
+  "address": "ul. Żywiecka 32",
+  "query": "Żywiecka 32"
+ },
+ "Filia 33": {
+  "lat": 50.014925,
+  "lng": 19.9286709,
+  "address": "ul. Zakopiańska 103",
+  "query": "Zakopiańska 103"
+ },
+ "Filia 34": {
+  "lat": 50.027647,
+  "lng": 19.9297157,
+  "address": "ul. Borsucza 12",
+  "query": "Borsucza 12"
+ },
+ "Filia 35": {
+  "lat": 49.9895599,
+  "lng": 19.9418235,
+  "address": "ul. T. Chałubińskiego 47",
+  "query": "Chałubińskiego 47"
+ },
+ "Filia 36": {
+  "lat": 49.9800687,
+  "lng": 19.955183,
+  "address": "ul. H. Niewodniczańskiego 123",
+  "query": "Niewodniczańskiego 123"
+ },
+ "Filia 37": {
+  "lat": 49.9947053,
+  "lng": 19.9880832,
+  "address": "ul. J.I. Sztaudyngera 5",
+  "query": "Sztaudyngera 5"
+ },
+ "Filia 39": {
+  "lat": 50.0132919,
+  "lng": 19.9501412,
+  "address": "ul. por. Halszki 1",
+  "query": "Halszki 1"
+ },
+ "Filia 40": {
+  "lat": 50.0128487,
+  "lng": 19.972315,
+  "address": "ul. Łużycka 55",
+  "query": "Łużycka 55"
+ },
+ "Filia 41": {
+  "lat": 50.0146222,
+  "lng": 19.953758,
+  "address": "ul. Gołaśka 13/1",
+  "query": "Gołaśka 13/1"
+ },
+ "Filia 42": {
+  "lat": 50.0226659,
+  "lng": 20.0484639,
+  "address": "ul. Agatowa 33",
+  "query": "Agatowa 33"
+ },
+ "Filia 42 Punkt": {
+  "lat": 50.0197437,
+  "lng": 20.0161369,
+  "address": "ul. Telimeny 9",
+  "query": "Telimeny 9"
+ },
+ "Filia 43": {
+  "lat": 50.0237807,
+  "lng": 19.9917139,
+  "address": "ul. gen. J. Jasińskiego 32",
+  "query": "Jasińskiego 32"
+ },
+ "Filia 45": {
+  "lat": 50.0160142,
+  "lng": 20.0085234,
+  "address": "ul. L. Teligi 24",
+  "query": "Teligi 24"
+ },
+ "Filia 45 Popularnonaukowa": {
+  "lat": 50.0160142,
+  "lng": 20.0085234,
+  "address": "ul. L. Teligi 24",
+  "query": "Teligi 24"
+ },
+ "Filia 46": {
+  "lat": 50.0446178,
+  "lng": 19.950831,
+  "address": "ul. B. Limanowskiego 4",
+  "query": "Limanowskiego 4"
+ },
+ "Filia 47": {
+  "lat": 50.0820595,
+  "lng": 20.0045618,
+  "address": "Os. Dywizjonu 303 1",
+  "query": "osiedle Dywizjonu 303 1"
+ },
+ "Filia 48": {
+  "lat": 50.0984773,
+  "lng": 20.0122588,
+  "address": "Os. Bohaterów Września 26",
+  "query": "osiedle Bohaterów Września 26"
+ },
+ "Filia 49": {
+  "lat": 50.0937177,
+  "lng": 20.0027113,
+  "address": "Os. Tysiąclecia 42",
+  "query": "osiedle Tysiąclecia 42"
+ },
+ "Filia 50": {
+  "lat": 50.0846486,
+  "lng": 20.0137919,
+  "address": "Os. Kościuszkowskie 5",
+  "query": "osiedle Kościuszkowskie 5"
+ },
+ "Filia 51": {
+  "lat": 50.0891906,
+  "lng": 20.0148022,
+  "address": "Os. Kalinowe 4",
+  "query": "osiedle Kalinowe 4"
+ },
+ "Filia 52": {
+  "lat": 50.0942525,
+  "lng": 20.0575363,
+  "address": "Os. Na Stoku 1",
+  "query": "osiedle Na Stoku 1"
+ },
+ "Filia 53": {
+  "lat": 50.0737411,
+  "lng": 20.0492494,
+  "address": "Os. Stalowe 12",
+  "query": "osiedle Stalowe 12"
+ },
+ "Filia 54": {
+  "lat": 50.0673409,
+  "lng": 20.0501099,
+  "address": "Os. Młodości 8",
+  "query": "osiedle Młodości 8"
+ },
+ "Filia 56 Oddział dla dorosłych": {
+  "lat": 50.0759262,
+  "lng": 20.0379002,
+  "address": "Os. Zgody 7",
+  "query": "osiedle Zgody 7"
+ },
+ "Filia 56 Oddział dla dzieci": {
+  "lat": 50.0759262,
+  "lng": 20.0379002,
+  "address": "Os. Zgody 7",
+  "query": "osiedle Zgody 7"
+ }
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kody Legimi – mapa filii Biblioteki Kraków</title>
+  <meta name="description" content="Mapa filii Biblioteki Kraków z liczbą dostępnych kodów Legimi">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📚</text></svg>">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="bar">
+    <div class="bar__title">
+      <h1>Kody Legimi <span>· Biblioteka Kraków</span></h1>
+      <p class="bar__meta" id="meta">Ładowanie…</p>
+    </div>
+    <div class="bar__controls">
+      <label class="switch">
+        <input type="checkbox" id="onlyAvailable">
+        <span class="switch__track" aria-hidden="true"></span>
+        <span>Pokaż tylko dostępne</span>
+      </label>
+      <ul class="legend" aria-label="Legenda">
+        <li><i class="box box--red"></i>0</li>
+        <li><i class="box box--yellow"></i>1–9</li>
+        <li><i class="box box--green"></i>10+</li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="layout">
+    <div id="map" role="region" aria-label="Mapa filii"></div>
+    <aside class="panel" id="panel">
+      <button class="panel__toggle" id="panelToggle" aria-expanded="true">
+        <span id="panelTitle">Dostępne teraz</span><span class="chev">▾</span>
+      </button>
+      <ol class="panel__list" id="list"></ol>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
