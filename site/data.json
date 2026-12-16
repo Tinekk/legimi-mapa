@@ -1,6 +1,6 @@
 {
  "source": "https://biblioteka.krakow.pl/legimi_stat/index.html",
- "updatedAt": "2026-12-13 15:57:05",
+ "updatedAt": "2026-12-16 17:29:21",
  "branches": [
   {
    "id": "Biblioteka Główna",
@@ -296,9 +296,9 @@
    "id": "Filia 30",
    "name": "Filia 30",
    "url": "https://biblioteka.krakow.pl/filia-30",
-   "codes": 10,
+   "codes": 0,
    "address": "ul. Dziewiarzy 7",
-   "note": "7-10 grudnia nieczynne",
+   "note": null,
    "lat": 50.0180825,
    "lng": 19.8069295
   },
@@ -358,7 +358,7 @@
    "url": "https://biblioteka.krakow.pl/filia-35",
    "codes": 0,
    "address": "ul. T. Chałubińskiego 47",
-   "note": null,
+   "note": "nieczynne 28 grudnia 2026 - 8 stycznia 2027",
    "lat": 49.9895599,
    "lng": 19.9418235
   },
